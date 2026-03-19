@@ -1,0 +1,76 @@
+# .gitignore for Document Understanding System
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+input_documents/*
+!input_documents/README.md
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Sensitive data
+*.env
+.env.local
+config_local.py
+
+# Test outputs
+test_output/
+temp/
+
+# Large files
+*.pdf
+*.zip
+*.tar.gz

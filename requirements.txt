@@ -1,0 +1,22 @@
+# Core Dependencies
+Flask==3.0.0
+pytesseract>=0.3.10
+Pillow>=9.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# OCR and Image Processing
+pdf2image>=1.16.0
+PyPDF2>=3.0.0
+
+# Machine Learning (Optional - for advanced classification)
+scikit-learn>=1.0.0
+python-dateutil>=2.8.0
+
+# Utilities
+regex>=2023.0.0
+python-dotenv>=1.0.0
+tqdm>=4.60.0
+# Optional: For better text extraction
+easyocr==1.7.1
